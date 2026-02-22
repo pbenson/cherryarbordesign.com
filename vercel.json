@@ -1,9 +1,3 @@
 {
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://www.pb0.dev/cherry-arbor-design",
-      "permanent": true
-    }
-  ]
+  "framework": "astro"
 }
